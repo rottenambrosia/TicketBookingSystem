@@ -1,0 +1,86 @@
+[
+  {
+    "train_id": "wbxpr",
+    "train_no": 23456,
+    "seats": [
+      [0, 0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0, 0]
+    ],
+    "station_times": {
+      "kolkata": "08:00:00",
+      "howrah": "08:15:00",
+      "sealdah": "08:30:00",
+      "bandel": "09:10:00",
+      "durgapur": "10:45:00",
+      "asansol": "11:30:00",
+      "burdwan": "12:15:00"
+    },
+    "stations": [
+      "kolkata",
+      "howrah",
+      "sealdah",
+      "bandel",
+      "durgapur",
+      "asansol",
+      "burdwan"
+    ]
+  },
+  {
+    "train_id": "wbxpr",
+    "train_no": 23457,
+    "seats": [
+      [0, 0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0, 0]
+    ],
+    "station_times": {
+      "kolkata": "14:00:00",
+      "howrah": "14:15:00",
+      "sealdah": "14:30:00",
+      "bandel": "15:10:00",
+      "durgapur": "16:45:00",
+      "asansol": "17:30:00",
+      "burdwan": "18:15:00"
+    },
+    "stations": [
+      "kolkata",
+      "howrah",
+      "sealdah",
+      "bandel",
+      "durgapur",
+      "asansol",
+      "burdwan"
+    ]
+  },
+  {
+    "train_id": "wbxpr",
+    "train_no": 23458,
+    "seats": [
+      [0, 0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0, 0]
+    ],
+    "station_times": {
+      "kolkata": "20:00:00",
+      "howrah": "20:15:00",
+      "sealdah": "20:30:00",
+      "bandel": "21:10:00",
+      "durgapur": "22:45:00",
+      "asansol": "23:30:00",
+      "burdwan": "00:15:00"
+    },
+    "stations": [
+      "kolkata",
+      "howrah",
+      "sealdah",
+      "bandel",
+      "durgapur",
+      "asansol",
+      "burdwan"
+    ]
+  }
+]
